@@ -1,0 +1,5 @@
+## Listado de historias de usuario 
+
+| Identificador  | Nombre               | Descripción     | Detalle      | Tareas| 
+|----------------|----------------------|-----------------|------------------|------------------|
+|[HU001](HU001)|Crear premios|Como coleccionista quiero crear nuevos premios para poder asociarlos a los artistas.|link detalle|link tareas
