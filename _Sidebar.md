@@ -4,10 +4,10 @@
 * [Reuniones obligatorias](Reuniones-Lunes)
 
 ## Sprint 1
-* Por definir
+* [Hu asignadas](HU-Sprint 1)
 
 ## Sprint 2
-* Por definir
+* [Hu asignadas](HU-Sprint 2)
 
 ## Sprint 3
-* Por definir
+* [Hu asignadas](HU-Sprint 3)
