@@ -1,18 +1,17 @@
 ## Inception
 
-* [Mapa de Historias de Usuario](Mapa-Historias-De-Usuario)
-* [Riesgos del proyecto](Riesgos-del-proyecto)
+* [Product Backlog](Product-Backlog)
 
 
 
 ## Sprint 1
-* [Product Backlog](Product-Backlog)
-* [Enunciado del proyecto](Enunciado-del-proyecto)
+
+* Por definir
 
 ## Sprint 2
-* [Product Backlog](Product-Backlog)
-* [Enunciado del proyecto](Enunciado-del-proyecto)
+
+* Por definir
 
 ## Sprint 3
-* [Product Backlog](Product-Backlog)
-* [Enunciado del proyecto](Enunciado-del-proyecto)
+
+* Por definir
