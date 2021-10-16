@@ -7,7 +7,8 @@
 |[HU009](HU009)|Comentar un álbum |Como coleccionista quiero comentar un álbum para dar a conocer mi opinión.|13|
 ## Responsables de tareas
 
-* ver tareas asignadas con iniciales HU0...
-* ver tareas asignadas con iniciales HU0... 
+* ver tareas asignadas con iniciales HU001
+* ver tareas asignadas con iniciales HU006
+* ver tareas asignadas con iniciales HU009
 
 Link tablero de tareas: [Link](https://github.com/e-rativa/Repo-Software-Movil/projects/1) 
