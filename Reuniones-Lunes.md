@@ -7,4 +7,4 @@ Reglas de trabajo: [Link](https://github.com/e-rativa/Repo-Software-Movil/wiki/R
 
 ## Lunes semana 2
 
-por definir
+**Acta**: Se realiza una Reunión corta para verificar los resultados obtenidos el fin de semana, y se sugiere esperar a la siguiente reunión para estimar el trabajo de la semana y los responsables, en donde se realizara la revisión respectiva de los comentarios de la entrega de la semana 1 y realizar las correcciones que sugiera el tutor, el equipo esta conforme con los resultados de la semana anterior y esta al día con los resultados esperados al día lunes. Se sugiere continuar con el rendimiento hasta la fecha. 
