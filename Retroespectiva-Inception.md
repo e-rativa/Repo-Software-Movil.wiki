@@ -1,13 +1,13 @@
-Johan Carvajal
+**Johan Carvajal**
 
 | Titulo  | Acciones               | 
 |----------------|----------------------|
 |DROP| Cambio de reuniones repentinas |
 |ADD| Consulta a tutores para mejorar las entregas |
 |KEEP| Comunicación oportuna por slack y disposición |
-|IMPROVE| Las habilidades para el uso de android con otros tutoriales y aumentar la velocidad |
+|IMPROVE| Las habilidades para el uso de android con otros tutoriales para aumentar la velocidad |
 
-Andres Salas
+**Andres Salas**
 
 | Titulo  | Acciones               | 
 |----------------|----------------------|
@@ -16,16 +16,16 @@ Andres Salas
 |KEEP| comunicar los bloqueos |
 |IMPROVE| apoyo a los compañeros |
 
-Elkin Rativa
+**Elkin Rativa**
 
 | Titulo  | Acciones               | 
 |----------------|----------------------|
 |DROP| |
 |ADD|  |
-|KEEP| Planeacion temprana |
-|IMPROVE| Distribucion de trabajo mas equilibrado a lo largo de la iteracion |
+|KEEP| Planeación temprana |
+|IMPROVE| Distribución de trabajo mas equilibrado a lo largo de la iteración |
 
-Oscar cortes medina
+**Oscar cortes medina**
 
 | Titulo  | Acciones               | 
 |----------------|----------------------|
@@ -37,12 +37,11 @@ Oscar cortes medina
 |IMPROVE| Distribución de tareas |
 
 
-
-Consolidado
+**Consolidado**
 
 | Titulo  | Acciones               | 
 |----------------|----------------------|
 |DROP| Cambio de reuniones repentinas |
-|ADD| Consulta a tutores para mejorar las entregas |
-|KEEP| Comunicación oportuna por slack y disposición |
-|IMPROVE| Las habilidades para el uso de android con otros tutoriales y aumentar la velocidad |
+|ADD| Consulta a tutores para mejorar las entregas, culminar las tareas en menor tiempo, Pair programing |
+|KEEP| Comunicación oportuna por slack y disposición, comunicar los bloqueos y Planeacion temprana  |
+|IMPROVE| Las habilidades para el uso de android con otros tutoriales para aumentar la velocidad y distribuir el trabajo a lo largo de la semana sin generar stoper a ningún integrante|
