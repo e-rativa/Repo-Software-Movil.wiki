@@ -25,7 +25,7 @@ Elkin Rativa
 |KEEP| Planeacion temprana |
 |IMPROVE| Distribucion de trabajo mas equilibrado a lo largo de la iteracion |
 
-Johan Carvajal
+Oscar cortes medina
 
 | Titulo  | Acciones               | 
 |----------------|----------------------|
@@ -34,14 +34,7 @@ Johan Carvajal
 |KEEP| Comunicación oportuna por slack y disposición |
 |IMPROVE| Las habilidades para el uso de android con otros tutoriales y aumentar la velocidad |
 
-Johan Carvajal
 
-| Titulo  | Acciones               | 
-|----------------|----------------------|
-|DROP| Cambio de reuniones repentinas |
-|ADD| Consulta a tutores para mejorar las entregas |
-|KEEP| Comunicación oportuna por slack y disposición |
-|IMPROVE| Las habilidades para el uso de android con otros tutoriales y aumentar la velocidad |
 
 Consolidado
 
