@@ -3,6 +3,7 @@
 * [Reglas de trabajo](Reglas-de-trabajo)
 * [Reuniones obligatorias](Reuniones-Lunes)
 * [Diseño UI](https://marvelapp.com/prototype/h679h6b)
+* [Retrospectiva](Retroespectiva-Inception)
 
 ## Sprint 1
 * [Hu asignadas](HU-Sprint-1)
