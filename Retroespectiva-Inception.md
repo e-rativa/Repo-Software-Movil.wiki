@@ -31,8 +31,8 @@ Oscar cortes medina
 |----------------|----------------------|
 |DROP|  |
 |ADD| Pair programing  |
-|KEEP| Comunicación 
-Apoyo 
+||KEEP| Comunicación |
+||Apoyo |
 Puntualidad |
 |IMPROVE| Distribución de tareas |
 
