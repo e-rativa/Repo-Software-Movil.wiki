@@ -7,7 +7,7 @@
 
 ## Sprint 1
 * [Hu asignadas](HU-Sprint-1)
-
+* [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/a_salasr_uniandes_edu_co/EWpDUXeQkNZFn1HMsrl4bGkBgap9QzpNszf0Undgr0dNxw?e=kSKijQ
 ## Sprint 2
 * [Hu asignadas](HU-Sprint-2)
 
