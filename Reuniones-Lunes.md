@@ -13,4 +13,8 @@ Reglas de trabajo: [Link](https://github.com/e-rativa/Repo-Software-Movil/wiki/R
 
 **Acta**: Se reunió todo el equipo y debido a q las entregas aun no estaban habilitadas para ver las instrucciones se decidió aplazar para el día martes (fin de la sesión). El día martes se reunió todo el equipo para realizar la retrospectiva de la Incepción, adicionalmente se reviso las entregas de la semana y determinar las fechas y las responsabilidades de los miembros del equipo. De la retrospectiva se encontró temas por mejorar, pero en términos generales el equipo se siente conforme con los resultados hasta la fecha
 
+## Lunes semana 4
+
+**Acta**: El día lunes se reunió todo el equipo para revisar los avances y compartir conocimientos adquiridos sobre android y solucionar las dudas sobre código, se considera que tenemos las herramientas para trabajar la semana y seguiremos con los seguimientos para evitar stooper inesperados. 
+
 Retrospectiva : [Link](Retroespectiva-Inception)
