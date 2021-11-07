@@ -1,6 +1,6 @@
 Pruebas manuales Sprint 1 HU0013
 
-**Tester**: Johan Carvajal
+**Tester**: Oscar Cortes
 
 |Ambiente | Url del documento               | 
 |----------------|----------------------|
