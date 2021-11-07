@@ -11,7 +11,7 @@
 * [Pruebas manuales](PM-Sprint-1)
 * [Pruebas automatizadas](PA-Sprint-1)
 * [APK](https://drive.google.com/drive/folders/1Cz0GgKvQaDD3GzM4NRfFotNskPzFQlCS?usp=sharing)
-* [Arquitectura](https://drive.google.com/file/d/1QeDy5vdMI_q7xIeNqnTQV1VN3GOPUo3D/view?usp=sharing)
+* [Arquitectura](https://drive.google.com/file/d/14V5jD5cxDhvFz2b18a8XHf8-G_Md33tN/view?usp=sharing)
 ## Sprint 2
 * [Hu asignadas](HU-Sprint-2)
 
