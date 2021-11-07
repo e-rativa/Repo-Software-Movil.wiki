@@ -10,6 +10,7 @@
 * [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/a_salasr_uniandes_edu_co/EWpDUXeQkNZFn1HMsrl4bGkBgap9QzpNszf0Undgr0dNxw?e=kSKijQ)
 * [Pruebas manuales](PM-Sprint-1)
 * [Pruebas automatizadas](PA-Sprint-1)
+* [APK](https://drive.google.com/drive/folders/1Cz0GgKvQaDD3GzM4NRfFotNskPzFQlCS?usp=sharing)
 ## Sprint 2
 * [Hu asignadas](HU-Sprint-2)
 
