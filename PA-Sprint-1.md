@@ -8,3 +8,12 @@ Pruebas automatizadas Sprint 1 HU0013
 |Issues detectados|Ninguno|
 |Emulador Nexus 5x API 28 |visualización del listado de premios|[Link](https://youtu.be/NS5iEz7xfOA)|
 |Issues detectados|Ninguno|
+
+Pruebas automatizadas Sprint 1 HU0007
+
+**Tester**: Elkin Rativa
+
+|Ambiente | Prueba | Video               | 
+|----------------|----------------------|----------------------|
+|Emulador Nexus 5x API 28 |Validacion formulario de album|[Link](https://youtu.be/wPoQnUuuaiw)|
+|Issues detectados|Ninguno|
