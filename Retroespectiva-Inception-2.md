@@ -21,9 +21,10 @@
 | Titulo  | Acciones               | 
 |----------------|----------------------|
 |DROP| |
-|ADD|  |
-|KEEP| Planeación temprana |
-|IMPROVE| Distribución de trabajo mas equilibrado a lo largo de la iteración |
+|ADD| Tener en cuenta el feedback del tutor |
+| | Revisar nuevamente las entregas y los criterios de aceptación antes de enviar las entregas para evitar faltantes |
+|KEEP| Organizar las actividades de forma temprana |
+|IMPROVE|  |
 
 **Oscar cortes medina**
 
