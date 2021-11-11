@@ -11,10 +11,10 @@
 
 | Titulo  | Acciones               | 
 |----------------|----------------------|
-|DROP| incumplir los compromisos |
-|ADD| culminar las tareas en menor tiempo |
-|KEEP| comunicar los bloqueos |
-|IMPROVE| apoyo a los compañeros |
+|DROP| |
+|ADD| terminar actividades individuales para aportar al trabajo en grupo |
+|KEEP| comunicar los bloqueos y apoyo al equipo |
+|IMPROVE| adquirir mayor conocimiento en kotlin y espresso |
 
 **Elkin Rativa**
 
