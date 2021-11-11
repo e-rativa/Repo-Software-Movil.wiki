@@ -24,7 +24,7 @@
 |ADD| Tener en cuenta el feedback del tutor |
 | | Revisar nuevamente las entregas y los criterios de aceptación antes de enviar las entregas para evitar faltantes |
 |KEEP| Organizar las actividades de forma temprana |
-|IMPROVE|  |
+|IMPROVE| Compartir agendas |
 
 **Oscar cortes medina**
 
