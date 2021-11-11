@@ -30,12 +30,12 @@
 
 | Titulo  | Acciones               | 
 |----------------|----------------------|
-|DROP|  |
+|DROP| Acumular tareas para el domingo |
 |ADD| Pair programing  |
 |KEEP| Comunicación |
 ||Apoyo |
 ||Puntualidad |
-|IMPROVE| Distribución de tareas |
+|IMPROVE| Conocimiento general de las herramientas |
 
 
 **Consolidado**
