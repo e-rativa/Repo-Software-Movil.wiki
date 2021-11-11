@@ -42,7 +42,7 @@
 
 | Titulo  | Acciones               | 
 |----------------|----------------------|
-|DROP| Cambio de reuniones repentinas |
-|ADD| Consulta a tutores para mejorar las entregas, culminar las tareas en menor tiempo, Pair programing |
-|KEEP| Comunicación oportuna por slack y disposición, comunicar los bloqueos y Planeacion temprana  |
-|IMPROVE| Las habilidades para el uso de android con otros tutoriales para aumentar la velocidad y distribuir el trabajo a lo largo de la semana sin generar stoper a ningún integrante|
+|DROP|No tener tareas pendientes para el domingo para evitar no contar con apoyo de tutores o compañeros para modificaciones |
+|ADD| Consulta a tutores para mejorar las entregas,  terminar actividades individuales para aportar al trabajo en grupo, Tener en cuenta el feedback del tutor , Pair programing |
+|KEEP| Comunicación oportuna por slack y disposición, comunicar los bloqueos y Planeacion temprana  y Puntualidad |
+|IMPROVE| Las habilidades para el uso de android con otros tutoriales para aumentar la velocidad y distribuir el trabajo a lo largo de la semana sin generar stoper a ningún integrante, Compartir agendas|
