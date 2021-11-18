@@ -23,3 +23,8 @@ Reglas de trabajo: [Link](https://github.com/e-rativa/Repo-Software-Movil/wiki/R
 **Acta**: Se reunió todo el equipo y debido a q las entregas aun no estaban habilitadas para ver las instrucciones se decidió aplazar para el día martes (fin de la sesión). El día martes se reunió todo el equipo para realizar la retrospectiva del spring 1 y la estrategia de pruebas para el sprint 2, adicionalmente se reviso las entregas de la semana y determinar las fechas y las responsabilidades de los miembros del equipo. De la retrospectiva se encontró temas por mejorar, pero en términos generales el equipo se siente conforme con los resultados hasta la fecha
 
 Retrospectiva : [Link](Retroespectiva-Inception-2)
+
+
+## Lunes semana 6
+
+**Acta**: Se reunió todo el equipo y se reviso la retroalimentación de la primera entrega de la iteración 2 en base a esta se delego responsabilidades para completar los faltantes, adicionalmente como se encontró que se requería mayor dominio de habilidades para hacer mejoras a la app como pruebas varias se asignaron responsabilidades de profundización para cada integrante, esta se socializara el día viernes para realizarlas en toda la aplicación.
