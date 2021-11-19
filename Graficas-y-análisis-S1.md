@@ -4,4 +4,4 @@ Para el análisis de las gráficas recopilamos los issues asociados a los Pull R
 
 Como equipo sentimos que realizamos un buen planning poker para comprometer las HU Y los 26 story point que íbamos a realizar, para poder cumplir.
 
-**Graficas**:
+**Graficas**: [Shell Sprint 1](https://docs.google.com/spreadsheets/d/1jgj6XTdIEWa-B98QGCRT5tDedPnNHNAZXOy7hAeZNq0/edit?usp=sharing)
