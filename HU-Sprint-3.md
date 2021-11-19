@@ -1,10 +1,10 @@
 ## Historias de usuario:
 
-| Identificador  | Nombre               | Descripción     | Detalle      |
+| Identificador  | Nombre               | Descripción     | Puntos     |
 |----------------|----------------------|-----------------|------------------|
-|[HU003](HU003)|Consultar el listado de artistas |Como usuario visitante quiero ver el listado de artistas para escoger los que mas me interesan.|[Detalle](HU003)|
-|[HU004](HU004)|Consultar la información detallada de un artista. |Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre el.|[Detalle](HU004)|
-|[HU006](HU006)|Consultar la información detallada de coleccionista|Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales.|[Detalle](HU006)|
+|[HU003](HU003)|Consultar el listado de artistas |Como usuario visitante quiero ver el listado de artistas para escoger los que mas me interesan.|8|
+|[HU004](HU004)|Consultar la información detallada de un artista. |Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre el.|5|
+|[HU006](HU006)|Consultar la información detallada de coleccionista|Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales.|8|
 
 ## Responsables de tareas
 
