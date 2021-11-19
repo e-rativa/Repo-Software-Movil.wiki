@@ -13,9 +13,12 @@
 * [APK](https://drive.google.com/drive/folders/1Cz0GgKvQaDD3GzM4NRfFotNskPzFQlCS?usp=sharing)
 * [Arquitectura](https://drive.google.com/file/d/14V5jD5cxDhvFz2b18a8XHf8-G_Md33tN/view?usp=sharing)
 * [Retrospectiva](Retroespectiva-Inception-2)
+* [BurndownChart]()
 ## Sprint 2
 * [Hu asignadas](HU-Sprint-2)
 * [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/a_salasr_uniandes_edu_co/EVrkpJA-l1tDjXRn0C4yc_sB6V5qwi3LtBaaW1nHQpiw7Q?e=Cg9NCb)
+* [Micro-optimizadores]()
+* [Perfilamiento]()
 
 ## Sprint 3
 * [Hu asignadas](HU-Sprint-3)
