@@ -13,7 +13,7 @@
 * [APK](https://drive.google.com/drive/folders/1Cz0GgKvQaDD3GzM4NRfFotNskPzFQlCS?usp=sharing)
 * [Arquitectura](https://drive.google.com/file/d/14V5jD5cxDhvFz2b18a8XHf8-G_Md33tN/view?usp=sharing)
 * [Retrospectiva](Retroespectiva-Inception-2)
-* [BurndownChart](Sprint-1---Charts)
+* [Gráficas y análisis](Sprint-1---Charts)
 ## Sprint 2
 * [Hu asignadas](HU-Sprint-2)
 * [Arquitectura]()
