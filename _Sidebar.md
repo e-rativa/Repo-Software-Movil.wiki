@@ -18,6 +18,7 @@
 * [Hu asignadas](HU-Sprint-2)
 * [Arquitectura]()
 * [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/a_salasr_uniandes_edu_co/EVrkpJA-l1tDjXRn0C4yc_sB6V5qwi3LtBaaW1nHQpiw7Q?e=Cg9NCb)
+* [Coroutines]()
 * [Micro-optimizadores]()
 * [Perfilamiento]()
 
