@@ -1,6 +1,6 @@
 ## Historias de usuario:
 
-| Identificador  | Nombre               | Descripción     | Puntos de HU      |
+| Identificador  | Nombre               | Descripción     | Puntos    |
 |----------------|----------------------|-----------------|------------------|
 |[HU001](HU001)|Consultar catálogo de álbumes|Como usuario visitante quiero navegar el catalogo de los álbumes para escoger los que mas me interesan.|8|
 |[HU005](HU005)|Consultar listado de coleccionistas |Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese.|5|
