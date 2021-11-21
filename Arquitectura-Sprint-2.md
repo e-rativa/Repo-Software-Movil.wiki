@@ -13,3 +13,7 @@
 ## Diagrama de paquetes
 
 [Link](https://drive.google.com/file/d/1PfQcSBG102Z4cDrW403SXd6lGFF6_ZQa/view?usp=sharing)
+
+## Diagrama de clases
+
+[Link](https://drive.google.com/file/d/1rZOrYqnaf5HUJu37zZFEKDa_d4MWNQ9k/view?usp=sharing)
