@@ -24,5 +24,6 @@
 * [Perfilamiento](Perfilamiento)
 * [Pruebas automatizadas](PA-Sprint-2)
 * [Gráficas y análisis](Graficas-y-análisis-S2)
+* [APK](https://drive.google.com/file/d/1331BbM1WHxleNV-bEwZHZ4RzvjKmrKqX/view?usp=sharing)
 ## Sprint 3
 * [Hu asignadas](HU-Sprint-3)
