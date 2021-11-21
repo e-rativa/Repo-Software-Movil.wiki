@@ -15,8 +15,9 @@ Pruebas manuales Sprint 2 Hu009
 |Ambiente | Url del documento               | 
 |----------------|----------------------|
 |Emulador Nexus 5x resolucion 1080x1920:420dpi, API 30 , Android 11, x86, 6GB de almacenamiento , 1.5 Gb de ram                                                  |[Link](https://docs.google.com/spreadsheets/d/18NIQ9PwGwlsr6l4WvrNF_Ka7xL_vSE2B/edit?usp=sharing&ouid=105395642052829434489&rtpof=true&sd=true)|
-|Issues detectados|[Error-S2-Grafico-001](https://github.com/e-rativa/Repo-Software-Movil/projects/1#card-72382269)|
-||[Error-S2-Grafico-002](https://github.com/e-rativa/Repo-Software-Movil/projects/1#card-72382274)|
+|Issues detectados|[Error-S2-Grafico-001](https://github.com/e-rativa/Repo-Software-Movil/projects/1#card-73301969)|
+||[Error-S2-Grafico-002](https://github.com/e-rativa/Repo-Software-Movil/projects/1#card-73302497)|
+||[Error-S2-Validacion-001](https://github.com/e-rativa/Repo-Software-Movil/projects/1#card-73302487)|
 
  
 
