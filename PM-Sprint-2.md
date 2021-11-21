@@ -1,5 +1,5 @@
 
-Pruebas manuales Sprint 1 HU0013
+Pruebas manuales Sprint 2 HU001
 
 **Tester**: Oscar Cortes
 
@@ -10,7 +10,7 @@ Pruebas manuales Sprint 1 HU0013
 ||[Error-S1-Grafico-002](https://github.com/e-rativa/Repo-Software-Movil/projects/1#card-72372291)|
 ||[Error-S1-Validacion-001](https://github.com/e-rativa/Repo-Software-Movil/projects/1#card-72372928)|
 
-Pruebas manuales Sprint 1 HU007
+Pruebas manuales Sprint 2 -----
 
 **Tester**: ------
 
