@@ -1,4 +1,4 @@
-Pruebas automatizadas Sprint 2 HU005
+Pruebas automatizadas HU005
 
 **Tester**: Andres Salas
 
@@ -7,7 +7,8 @@ Pruebas automatizadas Sprint 2 HU005
 |Pixel_3a_API_30 |visualización del listado de premios|[Link](https://youtu.be/Q5woYoYqDCE)|
 |Issues detectados|Ninguno|
 
-Pruebas automatizadas Sprint 2 HU005
+
+Pruebas automatizadas HU005
 
 **Tester**: Andres Salas
 
@@ -16,7 +17,7 @@ Pruebas automatizadas Sprint 2 HU005
 |Pixel_3a_API_30 |Comentarios a un álbum|[Link]()|
 |Issues detectados|Ninguno|
 
-Pruebas automatizadas Sprint 1 HU0001
+Pruebas automatizadas HU0001
 
 **Tester**: Oscar Medina
 
