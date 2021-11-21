@@ -21,6 +21,6 @@
 * [Coroutines]()
 * [Micro-optimizadores](Microptimizaciones)
 * [Perfilamiento](Perfilamiento)
-
+* [Pruebas automatizadas](PA-Sprint-2)
 ## Sprint 3
 * [Hu asignadas](HU-Sprint-3)
