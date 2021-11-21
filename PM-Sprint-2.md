@@ -12,7 +12,7 @@ Pruebas manuales Sprint 1 HU0013
 
 Pruebas manuales Sprint 1 HU007
 
-**Tester**: Johan Carvajal
+**Tester**: ------
 
 |Ambiente | Url del documento               | 
 |----------------|----------------------|
