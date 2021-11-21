@@ -19,3 +19,6 @@ Pruebas manuales Sprint 2 -----
 ||[Error-S1-Grafico-004](https://github.com/e-rativa/Repo-Software-Movil/projects/1#card-72382274)|
 
 
+documento: https://docs.google.com/spreadsheets/d/18NIQ9PwGwlsr6l4WvrNF_Ka7xL_vSE2B/edit?usp=sharing&ouid=105395642052829434489&rtpof=true&sd=true
+
+
