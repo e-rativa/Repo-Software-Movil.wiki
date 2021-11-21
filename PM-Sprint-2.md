@@ -8,17 +8,16 @@ Pruebas manuales Sprint 2 HU001
 |Emulador Nexus 5x resolucion 1080x1920:420dpi, API 30 , Android 11, x86, 6GB de almacenamiento , 1.5 Gb de ram |[Link](https://docs.google.com/spreadsheets/d/1RkYpkCer3Edi6RWS53c_PMzbJnPdrXvr/edit?usp=sharing&ouid=105395642052829434489&rtpof=true&sd=true)|
 |Issues detectados|Ninguno|
 
-Pruebas manuales Sprint 2 -----
+Pruebas manuales Sprint 2 Hu009
 
-**Tester**: ------
+**Tester**: Johan Carvajal
 
 |Ambiente | Url del documento               | 
 |----------------|----------------------|
-|Emulador Nexus 5x resolucion 1080x1920:420dpi, API 30 , Android 11, x86, 6GB de almacenamiento , 1.5 Gb de ram                                                  |[Link](https://docs.google.com/spreadsheets/d/1I2dfwNfx1hpbm8M4OmLc7aVy1xSr2Fvr/edit?usp=sharing&ouid=116893207223010034568&rtpof=true&sd=true)|
-|Issues detectados|[Error-S1-Grafico-003](https://github.com/e-rativa/Repo-Software-Movil/projects/1#card-72382269)|
-||[Error-S1-Grafico-004](https://github.com/e-rativa/Repo-Software-Movil/projects/1#card-72382274)|
+|Emulador Nexus 5x resolucion 1080x1920:420dpi, API 30 , Android 11, x86, 6GB de almacenamiento , 1.5 Gb de ram                                                  |[Link](https://docs.google.com/spreadsheets/d/18NIQ9PwGwlsr6l4WvrNF_Ka7xL_vSE2B/edit?usp=sharing&ouid=105395642052829434489&rtpof=true&sd=true)|
+|Issues detectados|[Error-S2-Grafico-001](https://github.com/e-rativa/Repo-Software-Movil/projects/1#card-72382269)|
+||[Error-S2-Grafico-002](https://github.com/e-rativa/Repo-Software-Movil/projects/1#card-72382274)|
 
-
-documento: https://docs.google.com/spreadsheets/d/18NIQ9PwGwlsr6l4WvrNF_Ka7xL_vSE2B/edit?usp=sharing&ouid=105395642052829434489&rtpof=true&sd=true
+ 
 
 
