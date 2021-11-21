@@ -11,3 +11,5 @@
 [Link](https://misovirtual.virtual.uniandes.edu.co/codelabs/Heroku/index.html#2)
 
 ## Diagrama de paquetes
+
+[Link](https://drive.google.com/file/d/1PfQcSBG102Z4cDrW403SXd6lGFF6_ZQa/view?usp=sharing)
