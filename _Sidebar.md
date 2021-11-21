@@ -22,5 +22,6 @@
 * [Micro-optimizadores](Microptimizaciones)
 * [Perfilamiento](Perfilamiento)
 * [Pruebas automatizadas](PA-Sprint-2)
+* [Gráficas y análisis](Graficas-y-análisis-S2)
 ## Sprint 3
 * [Hu asignadas](HU-Sprint-3)
