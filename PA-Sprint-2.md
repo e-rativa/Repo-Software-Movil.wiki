@@ -23,5 +23,5 @@ Pruebas automatizadas HU0001
 
 |Ambiente | Prueba | Video               | 
 |----------------|----------------------|----------------------|
-|Emulador Nexus 5x API 28 |Validacion....|[Link]()|
+|Emulador Nexus 5x API 28 |Listado álbums|[Link](https://drive.google.com/file/d/1Wk46nsiMjn4bKi3TjVNq4hlvypu-tsCc/view?usp=sharing)|
 |Issues detectados|Ninguno|
