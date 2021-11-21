@@ -8,13 +8,13 @@ Pruebas automatizadas HU005
 |Issues detectados|Ninguno|
 
 
-Pruebas automatizadas HU005
+Pruebas automatizadas HU009
 
 **Tester**: Andres Salas
 
 |Ambiente | Prueba | Video               | 
 |----------------|----------------------|----------------------|
-|Pixel_3a_API_30 |Comentarios a un álbum|[Link]()|
+|Pixel_3a_API_30 |Comentarios a un álbum|[Link](https://youtu.be/rv1ePj1L3Gw)|
 |Issues detectados|Ninguno|
 
 Pruebas automatizadas HU0001
