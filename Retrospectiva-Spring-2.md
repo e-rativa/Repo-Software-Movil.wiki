@@ -22,7 +22,9 @@
 |----------------|----------------------|
 |DROP| |
 |ADD|  |
-|KEEP| |
+|KEEP| Trabajo en Equipo |
+| | Comunicación de problemas a tiempo |
+| | Adelantar trabajo de forma temprana en la semana |
 |IMPROVE|  |
 
 **Oscar cortes medina**
