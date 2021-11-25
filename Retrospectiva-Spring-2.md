@@ -12,9 +12,9 @@
 | Titulo  | Acciones               | 
 |----------------|----------------------|
 |DROP| |
-|ADD|  |
-|KEEP|  |
-|IMPROVE|  |
+|ADD| Conocimiento en pruebas reconocimiento |
+|KEEP| Mejorar micro optimizaciones y perfilamiento  |
+|IMPROVE||
 
 **Elkin Rativa**
 
