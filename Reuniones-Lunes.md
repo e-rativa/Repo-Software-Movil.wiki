@@ -34,4 +34,4 @@ Retrospectiva : [Link](Retroespectiva-Inception-2)
 
 **Acta**: Se reunió todo el equipo y se reviso el resultado de la iteración 2 donde se logro lo esperado, el equipo esta conforme con los resultados. Se realizo la retrospectiva, se verifico las entregas y se realizo la planeación para seguir cumpliendo con ellas a tiempo. 
 
-Retrospectiva : [Link](Retroespectiva-Inception-3)
+Retrospectiva : [Link](Retrospectiva-Spring-2)
