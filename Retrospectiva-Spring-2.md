@@ -3,9 +3,9 @@
 | Titulo  | Acciones               | 
 |----------------|----------------------|
 |DROP|  |
-|ADD|  |
-|KEEP|  |
-|IMPROVE|  |
+|ADD| Profundizar sobre micro optimizaciones  |
+|KEEP|  Comunicación y apoyo con el equipo |
+|IMPROVE|  Conocimientos específicos  |
 
 **Andres Salas**
 
@@ -32,7 +32,7 @@
 | Titulo  | Acciones               | 
 |----------------|----------------------|
 |DROP|  |
-|ADD| Más pair programing  |
+|ADD| Más pair programing   |
 |KEEP| Comunicación y apoyo con el equipo |
 |IMPROVE| Conocimientos específicos |
 
@@ -42,6 +42,6 @@
 | Titulo  | Acciones               | 
 |----------------|----------------------|
 |DROP| |
-|ADD|  |
-|KEEP|  |
-|IMPROVE|  |
+|ADD| Más pair programing  y Profundizar sobre micro optimizaciones|
+|KEEP|  Comunicación y apoyo con el equipo |
+|IMPROVE| Conocimientos específicos sobre pruebas E2E y android |
