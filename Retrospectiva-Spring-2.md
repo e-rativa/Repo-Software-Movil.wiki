@@ -32,9 +32,9 @@
 | Titulo  | Acciones               | 
 |----------------|----------------------|
 |DROP|  |
-|ADD|   |
-|KEEP| |
-|IMPROVE| |
+|ADD| Más pair programing  |
+|KEEP| Comunicación y apoyo con el equipo |
+|IMPROVE| Conocimientos específicos |
 
 
 **Consolidado**
