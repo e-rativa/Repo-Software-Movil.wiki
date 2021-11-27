@@ -28,3 +28,4 @@
 * [APK](https://drive.google.com/file/d/1331BbM1WHxleNV-bEwZHZ4RzvjKmrKqX/view?usp=sharing)
 ## Sprint 3
 * [Hu asignadas](HU-Sprint-3)
+* [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/r/personal/a_salasr_uniandes_edu_co/Documents/estrategia-pruebas-Sprint3.docx?d=w4efa83faa75c4d62822f242e6c249fe6&csf=1&web=1&e=q0OsLc)
