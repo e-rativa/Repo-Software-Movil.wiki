@@ -41,7 +41,7 @@
 
 | Titulo  | Acciones               | 
 |----------------|----------------------|
-|DROP| |
+|DROP| no se encontraron puntos críticos en este item |
 |ADD| Más pair programing  y Profundizar sobre micro optimizaciones|
 |KEEP|  Comunicación y apoyo con el equipo |
 |IMPROVE| Conocimientos específicos sobre pruebas E2E y android |
