@@ -13,7 +13,7 @@
 * [APK](https://drive.google.com/drive/folders/1Cz0GgKvQaDD3GzM4NRfFotNskPzFQlCS?usp=sharing)
 * [Arquitectura](https://drive.google.com/file/d/14V5jD5cxDhvFz2b18a8XHf8-G_Md33tN/view?usp=sharing)
 * [Retrospectiva](Retroespectiva-Inception-2)
-* [Gráficas y análisis](Graficas-y-análisis-S1)
+* [Gráficas y análisis 1](Graficas-y-análisis-S1)
 ## Sprint 2
 * [Hu asignadas](HU-Sprint-2)
 * [Arquitectura](Arquitectura-Sprint-2)
@@ -24,8 +24,9 @@
 * [Perfilamiento](Perfilamiento)
 * [Pruebas automatizadas](PA-Sprint-2)
 * [Retrospectiva](Retrospectiva-Spring-2)
-* [Gráficas y análisis](Graficas-y-análisis-S2)
+* [Gráficas y análisis 2](Graficas-y-análisis-S2)
 * [APK](https://drive.google.com/file/d/1331BbM1WHxleNV-bEwZHZ4RzvjKmrKqX/view?usp=sharing)
 ## Sprint 3
 * [Hu asignadas](HU-Sprint-3)
 * [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/r/personal/a_salasr_uniandes_edu_co/Documents/estrategia-pruebas-Sprint3.docx?d=w4efa83faa75c4d62822f242e6c249fe6&csf=1&web=1&e=q0OsLc)
+* [Gráficas y análisis 3](Graficas-y-análisis-S3)
