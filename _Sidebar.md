@@ -32,4 +32,4 @@
 * [Gráficas y análisis 3](Graficas-y-análisis-S3)
 * [Pruebas de Exploración Monkey](Pruebas-Monkey)
 * [Pruebas de Exploración Test Lab](Pruebas-Testlab)
-
+* [Perfilamiento](Perfilamiento3)
