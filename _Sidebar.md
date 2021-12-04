@@ -34,4 +34,5 @@
 * [Pruebas de Exploración Test Lab](Pruebas-Testlab)
 * [Perfilamiento](Perfilamiento3)
 * [Micro-optimizadores](Micro-Optimizaciones3)
-* [Arquitectura](https://drive.google.com/file/d/16Axg0Gc9LkOBs7tjubycqKbRLaB-6sKU/view?usp=sharing)
+* [Arquitectura](Arquitectura-spring-3)
+https://drive.google.com/file/d/16Axg0Gc9LkOBs7tjubycqKbRLaB-6sKU/view?usp=sharing
