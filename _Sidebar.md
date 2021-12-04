@@ -33,3 +33,4 @@
 * [Pruebas de Exploración Monkey](Pruebas-Monkey)
 * [Pruebas de Exploración Test Lab](Pruebas-Testlab)
 * [Perfilamiento](Perfilamiento3)
+* [Micro-optimizadores](Micro-Optimizaciones3)
