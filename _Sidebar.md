@@ -30,4 +30,4 @@
 * [Hu asignadas](HU-Sprint-3)
 * [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/r/personal/a_salasr_uniandes_edu_co/Documents/estrategia-pruebas-Sprint3.docx?d=w4efa83faa75c4d62822f242e6c249fe6&csf=1&web=1&e=q0OsLc)
 * [Gráficas y análisis 3](Graficas-y-análisis-S3)
-* [Pruebas de Exploración aleatoria](Pruebas Monkey)
+* [Pruebas de Exploración aleatoria](Pruebas-Monkey)
