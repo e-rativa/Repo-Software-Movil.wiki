@@ -35,3 +35,7 @@ Retrospectiva : [Link](Retroespectiva-Inception-2)
 **Acta**: Se reunió todo el equipo y se reviso el resultado de la iteración 2 donde se logro lo esperado, el equipo esta conforme con los resultados. Se realizo la retrospectiva, se verifico las entregas y se realizo la planeación para seguir cumpliendo con ellas a tiempo. 
 
 Retrospectiva : [Link](Retrospectiva-Spring-2)
+
+## Lunes semana 8
+
+**Acta**: Se reunió todo el equipo y se reviso el resultado de la iteración 2 donde se logro lo esperado, el equipo esta conforme con los resultados. Se estableció las prioridades de las responsabilidades de cada uno para evitar  que alguno pueda ser stopper de otro teniendo encuentra las pruebas que se deben realizar, se establecieron fechas de entrega máxima para cada responsabilidad. 
