@@ -4,7 +4,7 @@ Pruebas automatizadas HU005
 
 |Ambiente | Prueba | Video               | 
 |----------------|----------------------|----------------------|
-|Pixel_3a_API_30 |visualización del listado de premios|[Link](https://youtu.be/Q5woYoYqDCE)|
+|Pixel_3a_API_30 |visualización del listado de coleccionistas|[Link](https://youtu.be/Q5woYoYqDCE)|
 |Issues detectados|Ninguno|
 
 
