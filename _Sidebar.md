@@ -33,6 +33,7 @@
 * [Pruebas de Exploración Monkey](Pruebas-Monkey)
 * [Pruebas de Exploración Test Lab](Pruebas-Testlab)
 * [Pruebas de Accesibilidad](Pruebas-Accesibilidad)
+* [Pruebas automatizadas](PA-Sprint-3)
 * [Perfilamiento](Perfilamiento3)
 * [Micro-optimizadores](Micro-Optimizaciones3)
 * [Arquitectura](Arquitectura-spring-3)
