@@ -32,6 +32,7 @@
 * [Gráficas y análisis 3](Graficas-y-análisis-S3)
 * [Pruebas de Exploración Monkey](Pruebas-Monkey)
 * [Pruebas de Exploración Test Lab](Pruebas-Testlab)
+* [Pruebas de Accesibilidad](Pruebas-Accesibilidad)
 * [Perfilamiento](Perfilamiento3)
 * [Micro-optimizadores](Micro-Optimizaciones3)
 * [Arquitectura](Arquitectura-spring-3)
